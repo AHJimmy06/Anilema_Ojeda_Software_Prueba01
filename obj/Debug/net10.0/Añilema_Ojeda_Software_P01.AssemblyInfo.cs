@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Añilema_Ojeda_Software_P01")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cdbf74d5fe6c9c391215ccc94d62f41c54c1d6c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c34b053741c25b170407909d15dcd5fb4d211d7e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Añilema_Ojeda_Software_P01")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Añilema_Ojeda_Software_P01")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
